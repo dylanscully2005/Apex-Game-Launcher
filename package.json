@@ -1,0 +1,48 @@
+{
+  "name": "apex-core-launcher",
+  "productName": "Apex Core Launcher",
+  "version": "1.0.0",
+  "description": "Vertex Ecosystem Client",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win"
+  },
+  "author": "Vertex Limited",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dylanscully2005/Apex-Game-Launcher.git"
+  },
+  "devDependencies": {
+    "electron": "^42.1.0",
+    "electron-builder": "^24.13.3"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "electron-updater": "^6.1.7"
+  },
+  "build": {
+    "appId": "com.vertexlimited.apexcore",
+    "win": {
+      "target": "nsis"
+    },
+    "publish": [
+      {
+        "provider": "github",
+        "owner": "dylanscully2005",
+        "repo": "apex-core-launcher"
+      }
+    ],
+    "nsis": {
+      "oneClick": false,
+      "perMachine": true,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "shortcutName": "Apex Core Launcher"
+    },
+    "directories": {
+      "output": "dist"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Apex Core Launcher</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="launcher-frame">
+        <aside class="sidebar" id="sidebar-nav" style="display: none;">
+            <div class="branding">
+                <h1 class="title-main">APEX CORE</h1>
+                <span class="title-sub">LAUNCHER</span>
+            </div>
+            
+            <nav class="navigation-links">
+                <button class="menu-tab active" data-target="dashboard">DASHBOARD</button>
+                <button class="menu-tab" data-target="bugs">BUGS / SUGGESTIONS</button>
+                <button class="menu-tab" data-target="store">STORE</button>
+                <button class="menu-tab" data-target="library">LIBRARY</button>
+            </nav>
+
+            <div class="identity-card" id="identity-card" style="cursor: pointer; transition: border-color 0.2s;">
+                <div class="status-indicator online" style="width:10px; height:10px; background:#00ffcc; border-radius:50%;"></div>
+                <div style="margin-left: 10px;">
+                    <span id="display-username" style="display:block; font-size:12px; font-weight:bold; color: #fff;"></span>
+                    <span style="font-size:10px; color:#8f94a0;">ApexLink Secured</span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-viewport" id="main-viewport"></main>
+    </div>
+
+    <div id="settings-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #272a3f; padding-bottom: 15px; margin-bottom: 20px;">
+                <h3 style="margin: 0; color: #fff; letter-spacing: 2px;">DRIVER SETTINGS</h3>
+                <button id="btn-close-modal" style="background: none; border: none; color: #8b90a0; font-size: 20px; cursor: pointer;">&times;</button>
+            </div>
+            
+            <label style="color: #8b90a0; font-size: 11px;">DISPLAY NAME (Public)</label>
+            <input type="text" id="setting-display-name" style="width: 100%; padding: 10px; margin-bottom: 15px; background: #0b0c14; border: 1px solid #272a3f; color: white; box-sizing: border-box; outline: none; border-radius: 4px;">
+            
+            <label style="color: #8b90a0; font-size: 11px;">RECOVERY EMAIL</label>
+            <input type="email" id="setting-email" placeholder="driver@example.com" style="width: 100%; padding: 10px; margin-bottom: 15px; background: #0b0c14; border: 1px solid #272a3f; color: white; box-sizing: border-box; outline: none; border-radius: 4px;">
+            
+            <label style="color: #8b90a0; font-size: 11px;">SERVER REGION</label>
+            <select id="setting-region" style="width: 100%; padding: 10px; margin-bottom: 25px; background: #0b0c14; border: 1px solid #272a3f; color: white; box-sizing: border-box; outline: none; border-radius: 4px;">
+                <option value="EU">Europe (EU)</option>
+                <option value="NA">North America (NA)</option>
+                <option value="OCE">Oceania (OCE)</option>
+            </select>
+
+            <button id="btn-save-settings" style="width: 100%; padding: 12px; background: #7000ff; color: white; border: none; font-weight: bold; cursor: pointer; border-radius: 4px; margin-bottom: 10px;">SAVE CHANGES</button>
+            <button id="btn-logout" style="width: 100%; padding: 12px; background: transparent; border: 1px solid #ff007a; color: #ff007a; font-weight: bold; cursor: pointer; border-radius: 4px;">TERMINATE SESSION (LOG OUT)</button>
+        </div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
